@@ -1,6 +1,7 @@
 Welcome to the ku-polls wiki!
 KU Polls Project documents
 
+* [[Home]]
 * [[Vision Statement]]
 * [[Requirements]]
 * [[Development Plan]]
