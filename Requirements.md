@@ -1,4 +1,3 @@
-## Requirements
 
 1. Display a list of poll questions with multiple-choice answers.
 2. Visiter can select a poll question and vote for a choice. His vote is added to the total.
