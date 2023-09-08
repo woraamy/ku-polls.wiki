@@ -19,3 +19,6 @@ A workable web app that displays poll questions and allows visitors to select a 
 * Users can freely see the results page and polls page without having to vote.
 * Hide sensitive data from users
 * Apply unit tests to the code.
+
+## Tasks
+All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/woraamy/projects/2/views/3)
