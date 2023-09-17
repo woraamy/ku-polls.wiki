@@ -1,1 +1,1 @@
-![](UML class.png)
+![Domain Model](https://lucid.app/lucidchart/20fcdb0f-2cf3-4a81-9fc3-42ec6c711696/edit?viewport_loc=-555%2C-366%2C2967%2C1574%2CHWEp-vi-RSFO&invitationId=inv_6f2f718e-49f0-4565-87cb-67224d34b9ac)
