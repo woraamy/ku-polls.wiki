@@ -13,3 +13,4 @@ A workable web application that displays poll questions and allows authorized us
 The application has an authentication to verify each user. Each user can vote only once for each poll question, but they can change their vote as long as the poll hasn't ended yet.
 
 ## Tasks
+All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/woraamy/projects/2/views/4)
