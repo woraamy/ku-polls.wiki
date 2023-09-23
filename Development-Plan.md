@@ -41,6 +41,15 @@ At the start of each iteration, the project pland and project requirements are r
 |:---------:|-----------|
 |     1     | Application displays a list of active polls and allows voting on each poll. |
 |           | Application shows total "votes" for each choice in a poll. The results are persistent across restarts. |
+|     2     | A poll has an end date. No voting is allowed after the end date.|
+|           | Users can freely see the results page and polls page without having to vote.|
+|           | Hide sensitive data from users|
+|           | Apply unit tests to the code.|
+|     3     | The application has an authentication to verify each user.|
+|           | Each user can vote only once for each poll question, but they can change their vote as long as the poll hasn't ended yet.|
+|     4     | The application displays a list of active polls and allows authenticated users to vote.|
+|           | Cleaner code |
+|           | Add “How to Run” instructions that include using the virtual env.|
 
 ## Technology and Tools
 
